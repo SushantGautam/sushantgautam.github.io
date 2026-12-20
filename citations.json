@@ -384,7 +384,7 @@
         },
         "filled": false,
         "author_pub_id": "t3Iie8cAAAAJ:Zph67rFs4hoC",
-        "num_citations": 67,
+        "num_citations": 69,
         "pub_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=t3Iie8cAAAAJ&pagesize=100&citation_for_view=t3Iie8cAAAAJ:Zph67rFs4hoC",
         "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=14697964148878031877",
         "cites_id": [
@@ -775,8 +775,8 @@
         "bib": {
             "title": "Using deep generative-based machine and ensemble learning framework for predicting ultimate bending capacity of circular steel tubes",
             "pub_year": "2026",
-            "author": "MS Salah, S Gautam, OA Mohamed",
-            "citation": "Results in Engineering, 110464, 2026"
+            "author": "MS Salah, MEAB Seghier, S Gautam, OA Mohamed",
+            "citation": "Results in Engineering 30, 110464, 2026"
         },
         "filled": false,
         "author_pub_id": "t3Iie8cAAAAJ:isC4tDSrTZIC",
